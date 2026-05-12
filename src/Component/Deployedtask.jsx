@@ -47,37 +47,3 @@ function Deployedtask() {
 }
 
 export default Deployedtask;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// import { NavLink } from "react-router-dom";
-
-// function Deployedtask() {
-//   return (
-//     <div className=" w-270 h-150 text-black">
-//       <div>
-//         <h2 className=" mt-10 flex justify-center items-center text-2xl font-bold">Deployed Task</h2>
-//       </div>
-//       <div className="h-full flex justify-center items-center">
-//         <h3 >no task found  <NavLink className="text-blue-800 hover:underline" to="/dashboard/addnewtask">Add new task</NavLink></h3>
-//       </div>
-
-//     </div>
-
-//   )
-// }
-
-// export default Deployedtask;
